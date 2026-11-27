@@ -1,0 +1,29 @@
+# Pakiety apt instalowane przez install.sh (jeden na linię, # = komentarz).
+# Niedostępne w danej wersji Ubuntu są pomijane z ostrzeżeniem.
+
+# Podstawy
+build-essential
+curl
+wget
+unzip
+zip
+git
+zsh
+ca-certificates
+gnupg
+stow
+
+# Narzędzia CLI
+fzf
+ripgrep
+bat
+fd-find
+jq
+htop
+tmux
+tree
+eza            # lepsze ls
+zoxide         # inteligentne cd (z <nazwa>)
+
+# Integracja z Windowsem
+wslu           # wslview – otwieranie linków/plików w aplikacjach Windowsa

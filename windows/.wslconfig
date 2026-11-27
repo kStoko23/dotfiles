@@ -1,0 +1,13 @@
+# C:\Users\<ty>\.wslconfig – kopiowane przez setup-windows.ps1.
+# Zmiany działają po `wsl --shutdown`.
+
+[wsl2]
+memory=12GB
+processors=8
+swap=4GB
+networkingMode=mirrored
+dnsTunneling=true
+autoProxy=true
+firewall=true
+autoMemoryReclaim=gradual
+sparseVhd=true

@@ -1,0 +1,21 @@
+# Globalny .gitignore (dla wszystkich repo)
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Edytory / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.swp
+*~
+
+# Sekrety
+.env
+.env.local
+*.pem

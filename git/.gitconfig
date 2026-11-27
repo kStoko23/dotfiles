@@ -1,0 +1,56 @@
+# ~/.gitconfig – zarządzane przez ~/dotfiles.
+# Imię, e-mail i credential helper są w ~/.gitconfig.local (poza repo, tworzy go install.sh).
+
+[include]
+    path = ~/.gitconfig.local
+
+[init]
+    defaultBranch = main
+
+[core]
+    autocrlf = input
+    editor = code --wait
+    excludesfile = ~/.gitignore_global
+    pager = less -FRX
+
+[pull]
+    rebase = true
+
+[push]
+    default = current
+    autoSetupRemote = true
+
+[fetch]
+    prune = true
+
+[rebase]
+    autoStash = true
+
+[merge]
+    conflictstyle = zdiff3
+
+[diff]
+    algorithm = histogram
+    colorMoved = default
+
+[rerere]
+    enabled = true
+
+[branch]
+    sort = -committerdate
+
+[help]
+    autocorrect = prompt
+
+[alias]
+    st = status -sb
+    co = checkout
+    sw = switch
+    br = branch
+    cm = commit -m
+    amend = commit --amend --no-edit
+    undo = reset --soft HEAD~1
+    lg = log --graph --pretty=format:'%C(yellow)%h%Creset %C(blue)%ad%Creset %s%C(red)%d%Creset %C(green)(%an)%Creset' --date=short
+    last = log -1 HEAD --stat
+    unstage = restore --staged
+    cleanup = "!git branch --merged | grep -vE '^\\*|main|master|develop' | xargs -r git branch -d"

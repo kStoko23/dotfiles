@@ -1,0 +1,6 @@
+# Nigdy nie commituj sekretów ani plików lokalnych
+*.local
+.env
+*.pem
+id_*
+*.key
